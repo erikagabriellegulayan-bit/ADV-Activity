@@ -1,38 +1,89 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap");
+
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
 }
+
 .container {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 15px;
-  background-color: #d673df;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.75), transparent 36%),
+    linear-gradient(135deg, #fde7f1, #f4bdd7);
 }
+
+.welcome-card {
+  width: min(560px, 100%);
+  padding: 48px;
+  text-align: center;
+  border: 1px solid #f3cadc;
+  border-radius: 18px;
+  background: rgba(255, 250, 252, 0.92);
+  box-shadow: 0 16px 45px rgba(186, 70, 127, 0.14);
+}
+
+.welcome-label {
+  margin: 0 0 10px;
+  color: #c44f85;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
 h1 {
-  color: #960e96;
+  margin: 0;
+  color: #96305f;
   font-weight: 800;
 }
+
+.welcome-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
 p {
   color: #831843;
 }
+
 button,
 .nav-button {
-  background-color: #f9a8d4;
-  color: #831843;
+  background-color: #b84979;
+  color: #ffffff;
   padding: 10px 25px;
   border: none;
-  border-radius: 8px;
+  border-radius: 999px;
   text-decoration: none;
   font-weight: bold;
   cursor: pointer;
 }
+
+.nav-button-light {
+  border: 1px solid #edbdd2;
+  background: #fff8fb;
+  color: #a13c69;
+}
+
 img {
   width: 180px;
   height: 180px;
   border-radius: 50%;
   object-fit: cover;
+}
+
+@media (max-width: 520px) {
+  .welcome-card {
+    padding: 36px 22px;
+  }
+
+  .welcome-actions {
+    flex-direction: column;
+  }
 }
